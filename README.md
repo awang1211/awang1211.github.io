@@ -1,6 +1,6 @@
-# Anruo Wang — Personal Site
+# Anruo Wang's Personal Site
 
-Source for **[awang1211.github.io](https://awang1211.github.io)** — my portfolio of policy research, data analysis and GIS work.
+Hello! Check my personal website here - **[awang1211.github.io](https://awang1211.github.io)** — which includes my portfolio of policy research, data analysis and GIS work.
 
 I study whether public policies actually reach the people they are meant to serve, and what it takes for governments to implement them well.   
 M.Ed. Education Policy & Analysis, Harvard Graduate School of Education · BSc International Social & Public Policy, LSE.
